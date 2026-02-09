@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Be My Valentine?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="mountains" aria-hidden="true">
+    <span class="mountain back"></span>
+    <span class="mountain mid"></span>
+    <span class="mountain front"></span>
+  </div>
+  <div class="floating-hearts" aria-hidden="true"></div>
+  <div class="floating-penguins" aria-hidden="true"></div>
+
+  <main class="card" id="card">
+    <p class="tag">Hi</p>
+    <div class="penguin-couple" aria-hidden="true">
+      <span class="penguin">🐧</span>
+      <span class="penguin-link">❤</span>
+      <span class="penguin">🐧</span>
+    </div>
+    <h1>Will You Be My Valentine?</h1>
+    <p class="subtext">
+      We can travel to the mountains together <3
+    </p>
+
+    <div class="actions" id="actions">
+      <button class="btn yes" id="yesBtn" type="button">Yes, absolutely</button>
+      <button class="btn no" id="noBtn" type="button">Let me think...</button>
+    </div>
+
+    <p class="message" id="message" aria-live="polite"></p>
+    <div class="photo-reveal" id="photoReveal" aria-hidden="true">
+      <img class="val-photo" src="IMG_7197.PNG" alt="Our photo together" />
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
